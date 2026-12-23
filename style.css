@@ -149,11 +149,11 @@ footer{
 /* my table */
 
 #results tr:nth-child(2) td:nth-child(2){
-    background-color: #F59ABB;
+    background-color: #E66C9B;
 }
 
 #results tr:nth-child(3) td:nth-child(2){
-    background-color: #E66C9B;
+    background-color: #F59ABB;
 }
 
 #results tr:nth-child(4) td:nth-child(2){
